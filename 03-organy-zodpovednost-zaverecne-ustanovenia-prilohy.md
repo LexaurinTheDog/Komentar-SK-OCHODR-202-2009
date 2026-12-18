@@ -256,7 +256,7 @@ Ustanovenie § 24 obsahuje spoločné a prechodné ustanovenia, ktoré upravujú
 
 **Vzťah k správnemu poriadku (ods. 7).** Na konanie podľa zákona sa vzťahuje zákon č. 71/1967 Zb. o správnom konaní (správny poriadok) (poznámka [38]), okrem prerušenia konania podľa § 10 ods. 2 a 3 a lehôt na rozhodnutie o prihláške podľa § 10 ods. 5 a § 11 ods. 1. Ide o trvalé, nie prechodné pravidlo; spolu s § 5 ods. 2 určuje procesný rámec celého zákona.
 
-Príklad: Osvedčenie udelené v roku 2005 podľa zákona č. 132/1989 Zb. si zachováva dobu platnosti podľa tohto zákona, ale nároky z jeho porušenia po 1. júni 2009 sa uplatnia podľa § 16 a sankcie podľa § 20 až § 22.
+Príklad: Osvedčenie udelené v roku 2005 podľa zákona č. 132/1989 Zb. si zachováva dobu platnosti podľa doterajších predpisov (ods. 2), ale nároky z jeho porušenia po 1. júni 2009 sa uplatnia podľa § 16 a sankcie podľa § 20 až § 22.
 
 ### § 25
 
